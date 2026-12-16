@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/KashmirNaturals/static/css/main.e27b62a3.css",
+    "main.js": "/KashmirNaturals/static/js/main.8de6e04c.js",
+    "index.html": "/KashmirNaturals/index.html",
+    "main.e27b62a3.css.map": "/KashmirNaturals/static/css/main.e27b62a3.css.map",
+    "main.8de6e04c.js.map": "/KashmirNaturals/static/js/main.8de6e04c.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e27b62a3.css",
+    "static/js/main.8de6e04c.js"
+  ]
+}

@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Frontend build
+.next/
+build/
+dist/
+out/
+coverage/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# System
+.DS_Store
+
+# Deployment
+.vercel/
